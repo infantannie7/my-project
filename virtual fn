@@ -1,0 +1,203 @@
+#include <iostream>
+using namespace std;
+
+class Shape {
+public:
+    virtual void draw() = 0; // pure virtual function
+};
+
+class Circle : public Shape {
+public:
+    void draw() {
+        cout << "Drawing Circle" << endl;
+    }
+};
+
+int main() {
+    Shape *s;
+    Circle c;
+    s = &c;
+    s->draw();
+}
+  //second program
+  #include <iostream>
+using namespace std;
+
+class Shape {
+public:
+    virtual void area() = 0;
+};
+
+class Rectangle : public Shape {
+public:
+    void area() {
+        cout << "Area of Rectangle" << endl;
+    }
+};
+
+int main() {
+    Shape *s = new Rectangle();
+    s->area();
+}
+  //third program
+  #include <iostream>
+using namespace std;
+
+class Animal {
+public:
+    virtual void sound() = 0;
+};
+
+class Dog : public Animal {
+public:
+    void sound() {
+        cout << "Dog barks" << endl;
+    }
+};
+
+int main() {
+    Animal *a = new Dog();
+    a->sound();
+}
+  //fourth program
+  #include <iostream>
+using namespace std;
+
+class Bank {
+public:
+    virtual void interest() = 0;
+};
+
+class SBI : public Bank {
+public:
+    void interest() {
+        cout << "SBI Interest Rate" << endl;
+    }
+};
+
+int main() {
+    Bank *b = new SBI();
+    b->interest();
+}
+  //fifth program
+#include <iostream>
+using namespace std;
+
+class Employee {
+public:
+    virtual void salary() = 0;
+};
+
+class Manager : public Employee {
+public:
+    void salary() {
+        cout << "Manager Salary" << endl;
+    }
+};
+
+int main() {
+    Employee *e = new Manager();
+    e->salary();
+}
+  //sixth program
+  #include <iostream>
+using namespace std;
+
+class Vehicle {
+public:
+    virtual void start() = 0;
+};
+
+class Car : public Vehicle {
+public:
+    void start() {
+        cout << "Car starts" << endl;
+    }
+};
+
+int main() {
+    Vehicle *v = new Car();
+    v->start();
+}
+  //seventh program
+  #include <iostream>
+using namespace std;
+
+class Student {
+public:
+    virtual void grade() = 0;
+};
+
+class Result : public Student {
+public:
+    void grade() {
+        cout << "Student Grade A" << endl;
+    }
+};
+
+int main() {
+    Student *s = new Result();
+    s->grade();
+}
+  //eigth program
+  #include <iostream>
+using namespace std;
+
+class Payment {
+public:
+    virtual void pay() = 0;
+};
+
+class UPI : public Payment {
+public:
+    void pay() {
+        cout << "Payment via UPI" << endl;
+    }
+};
+
+int main() {
+    Payment *p = new UPI();
+    p->pay();
+}
+  //ninth program
+  #include <iostream>
+using namespace std;
+
+class Shape {
+public:
+    virtual void perimeter() = 0;
+};
+
+class Square : public Shape {
+public:
+    void perimeter() {
+        cout << "Perimeter of Square" << endl;
+    }
+};
+
+int main() {
+    Shape *s = new Square();
+    s->perimeter();
+}
+  //tenth program
+  #include <iostream>
+using namespace std;
+
+class Device {
+public:
+    virtual void powerOn() = 0;
+};
+
+class Laptop : public Device {
+public:
+    void powerOn() {
+        cout << "Laptop Power On" << endl;
+    }
+};
+
+int main() {
+    Device *d = new Laptop();
+    d->powerOn();
+}
+    
+  
